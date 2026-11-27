@@ -261,6 +261,10 @@ def _apply_persona_ref_count(text: str, persona_ref_count: int) -> str:
         text.replace("三张人设参考图", f"{count_cn}张人设参考图")
         .replace("1张人设参考图", f"{count_cn}张人设参考图")
         .replace("前1张为人设图", f"前{persona_ref_count}张为人设图")
+        # 「以前N张参考图」「不保留前N张参考图」不含「人设」二字，
+        # 上面那条「1张人设参考图」命不中，会残留「以前一张…参考图3」的自相矛盾。
+        .replace("前1张参考图", f"前{persona_ref_count}张参考图")
+        .replace("前一张参考图", f"前{count_cn}张参考图")
         .replace("参考图总数为2张", f"参考图总数为{wardrobe_index}张")
         .replace("参考图2", f"参考图{wardrobe_index}")
     )
