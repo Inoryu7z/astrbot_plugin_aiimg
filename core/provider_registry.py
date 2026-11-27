@@ -666,7 +666,7 @@ class ProviderRegistry:
                 timeout=int(conf.get("timeout") or 120),
                 max_retries=int(conf.get("max_retries") or 2),
                 default_model=str(conf.get("model") or "").strip(),
-                default_size=str(conf.get("default_size") or "4096x4096").strip(),
+                default_size=str(conf.get("default_size") or "1.5K").strip(),
                 supports_edit=bool(conf.get("supports_edit", True)),
                 extra_body=_as_dict(conf.get("extra_body")) or None,
                 user_agent=str(conf.get("user_agent") or "").strip() or None,

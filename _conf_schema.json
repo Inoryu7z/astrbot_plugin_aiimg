@@ -1092,8 +1092,8 @@
       },
       "ark_seedream": {
         "name": "Ark Seedream",
-        "description": "ByteDance ARK Seedream 系列专用（Seedream 5.0 pro 等）。",
-        "hint": "与 OpenAI ImagesURL 一致，但改图不发送 sequential_image_generation 参数。full_generate_url/full_edit_url 填完整 URL。",
+        "description": "ByteDance ARK Seedream 系列专用（Seedream 5.5 / 5.0 pro 等）。",
+        "hint": "与 OpenAI ImagesURL 一致，但改图不发送 sequential_image_generation 参数。full_generate_url/full_edit_url 填完整 URL。Seedream 5.5 推荐默认档位 1.5K（2K 像素约为其两倍）。",
         "items": {
           "id": {
             "type": "string",
@@ -1126,7 +1126,7 @@
           "model": {
             "type": "string",
             "description": "模型名称",
-            "hint": "例如 doubao-seedream-1-0-pro-250828 或接入点 ep-xxx。",
+            "hint": "例如 doubao-seedream-5-5-261028、doubao-seedream-1-0-pro-250828 或接入点 ep-xxx。",
             "default": ""
           },
           "supports_edit": {
@@ -1147,7 +1147,7 @@
           "default_size": {
             "type": "string",
             "description": "默认输出尺寸",
-            "default": "4096x4096"
+            "default": "1.5K"
           },
           "extra_body": {
             "type": "object",
